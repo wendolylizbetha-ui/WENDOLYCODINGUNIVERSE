@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WENDOLY'S CODING UNIVERSE 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="cyber-header">
+        <nav class="cyber-nav">
+            <h1 class="cyber-logo">WENDOLY'S CODING UNIVERSE</h1>
+            <ul class="cyber-menu">
+                <li><a href="#html-section">HTML</a></li>
+                <li><a href="#css-section">CSS</a></li>
+                <li><a href="#javascript-section">JavaScript</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cyber-main">
+        <section id="intro-section" class="cyber-section intro-section">
+            <div class="intro-content">
+                <h2>¡Bienvenida al Futuro de la Programación! ✨</h2>
+                <p>Prepárate para un viaje visual y mental a través de los tres pilares de la web. Aquí, el código es arte, y cada línea te acerca a un nuevo poder. ¡A programar!</p>
+            </div>
+            <div class="glow-sphere"></div>
+        </section>
+
+        <section id="html-section" class="cyber-section code-section">
+            <h2 class="section-title">HTML: El Corazón del Cyber-Espacio ❤️</h2>
+            <div class="section-content">
+                <p>El **lenguaje de marcado de hipertexto** crea la estructura y los elementos que ves. Es el esqueleto del ciber-universo. ¡Sin él, no hay nada!</p>
+                
+                <h3>Estructura Básica y Etiquetas Esenciales</h3>
+                <div class="code-container">
+                    <div class="scrollable-code">
+                        <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Título de la Página&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Títulos --&gt;
+    &lt;h1&gt;Hola, ¡soy un título principal!&lt;/h1&gt;
+    &lt;h2&gt;Soy un subtítulo&lt;/h2&gt;
+
+    &lt;!-- Párrafos --&gt;
+    &lt;p&gt;Este es un párrafo de texto. Sirve para mostrar información.&lt;/p&gt;
+
+    &lt;!-- Enlaces (hipervínculos) --&gt;
+    &lt;a href="https://google.com" target="_blank"&gt;Ir a Google&lt;/a&gt;
+
+    &lt;!-- Imágenes --&gt;
+    &lt;img src="futuristic-image.png" alt="Una imagen futurista"&gt;
+
+    &lt;!-- Listas --&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Elemento de lista desordenada&lt;/li&gt;
+        &lt;li&gt;Elemento de lista desordenada 2&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;!-- Tablas --&gt;
+    &lt;table&gt;
+        &lt;thead&gt;
+            &lt;tr&gt;
+                &lt;th&gt;Etiqueta&lt;/th&gt;
+                &lt;th&gt;Función&lt;/th&gt;
+            &lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+            &lt;tr&gt;
+                &lt;td&gt;&amp;lt;p&amp;gt;&lt;/td&gt;
+                &lt;td&gt;Define un párrafo&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;&amp;lt;div&amp;gt;&lt;/td&gt;
+                &lt;td&gt;Define una división o contenedor&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/tbody&gt;
+    &lt;/table&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                </div>
+                
+                <h3>¡Mini-Juego: Arma el Código!</h3>
+                <p>Arrastra y suelta las etiquetas para formar la estructura de una página. (Esta parte se implementará con JavaScript).</p>
+                <div id="html-quiz" class="quiz-container">
+                    </div>
+            </div>
+        </section>
+
+        <section id="css-section" class="cyber-section code-section">
+            <h2 class="section-title">CSS: El Alma del Futuro Estilo 💖</h2>
+            <div class="section-content">
+                <p>**Cascading Style Sheets** es el lenguaje que hace que tu página se vea impresionante. Con él, controlas colores, tipografías, animaciones y mucho más. Es la moda del cyber-espacio.</p>
+
+                <h3>Selectores, Propiedades y Clases</h3>
+                <div class="code-container">
+                    <div class="scrollable-code">
+                        <pre><code class="language-css">/* Selector de elemento */
+body {
+    background-color: #0d0d2b; /* Fondo futurista oscuro */
+    font-family: 'Orbitron', sans-serif;
+    line-height: 1.6;
+}
+
+/* Selector de clase */
+.section-title {
+    color: #e0b0ff; /* Púrpura pastel brillante */
+    text-shadow: 0 0 10px #e0b0ff, 0 0 20px rgba(224, 176, 255, 0.5);
+    transition: color 0.3s;
+}
+
+.section-title:hover {
+    color: #fff;
+}
+
+/* Selector de ID */
+#intro-section {
+    padding: 100px 0;
+    text-align: center;
+}
+
+/* Propiedades de caja (Box Model) */
+.box-example {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 5px solid #ff69b4;
+    margin: 20px auto;
+    background-color: rgba(255, 105, 180, 0.2);
+    border-radius: 10px;
+}
+
+/* Animaciones y transformaciones */
+.cyber-logo {
+    transition: transform 0.5s ease-in-out;
+}
+.cyber-logo:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.intro-content {
+    animation: fadeIn 2s ease-in-out;
+}</code></pre>
+                    </div>
+                </div>
+                
+                <h3>Mini-Juego: Adivina el Color</h3>
+                <p>Juega a adivinar los códigos hexadecimales de colores. (Implementado con JavaScript).</p>
+                <div id="css-quiz" class="quiz-container">
+                    </div>
+            </div>
+        </section>
+
+        <section id="javascript-section" class="cyber-section code-section">
+            <h2 class="section-title">JavaScript: La Magia Dinámica de la Ciber-Realidad ✨</h2>
+            <div class="section-content">
+                <p>**JavaScript** es el motor interactivo. Con él, tu página "cobra vida" con lógica, eventos y manipulación de elementos. ¡Es la magia detrás de la cortina!</p>
+                
+                <h3>Variables, Bucles y Funciones</h3>
+                <div class="code-container">
+                    <div class="scrollable-code">
+                        <pre><code class="language-javascript">// 1. Variables y Tipos de Datos
+const nombre = "Wendoly"; // string (cadena de texto)
+let edad = 20; // number (número)
+let esEstudiante = true; // boolean (verdadero/falso)
+
+// 2. Estructuras Condicionales (if/else)
+if (edad > 18) {
+    console.log("Puedes programar libremente!");
+} else {
+    console.log("¡Sigue practicando!");
+}
+
+// 3. Bucles (for, while)
+console.log("Bucle For:");
+for (let i = 0; i < 3; i++) {
+    console.log("Repetición número " + (i + 1));
+}
+
+let contador = 0;
+console.log("\nBucle While:");
+while (contador < 2) {
+    console.log("Contador: " + contador);
+    contador++;
+}
+
+// 4. Funciones
+function saludar(usuario) {
+    return "¡Hola, " + usuario + "!";
+}
+console.log(saludar(nombre));
+
+// 5. Manipulación del DOM (Document Object Model)
+// Obtener un elemento por su ID
+const miTitulo = document.querySelector('h1');
+// Cambiar su contenido de texto
+miTitulo.textContent = '¡Nuevo título!';
+
+// Añadir un evento de clic
+miTitulo.addEventListener('click', () => {
+    alert('Hiciste clic en el título!');
+});</code></pre>
+                    </div>
+                </div>
+
+                <h3>¡Actividad: Crea una Galaxia!</h3>
+                <p>Haz clic para generar estrellas y planetas en el lienzo. ¡Aprende a usar el DOM (Document Object Model) y eventos!</p>
+                <div id="js-activity" class="activity-container">
+                    <canvas id="galaxy-canvas"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="cyber-footer">
+        <p>WENDOLY'S CODING UNIVERSE © 2025 | Todos los Derechos Reservados 💖</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

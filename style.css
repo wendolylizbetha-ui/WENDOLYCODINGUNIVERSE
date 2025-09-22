@@ -1,0 +1,227 @@
+/* Paleta de Colores Futurista-Girly */
+:root {
+    --color-bg-dark: #0d0d2b;
+    --color-text-light: #e0e0e0;
+    --color-accent-pink: #ff69b4; /* Rosa Neón */
+    --color-accent-purple: #b39cd0; /* Lila Brillante */
+    --color-accent-blue: #a3e0f4; /* Azul Pastel */
+    --color-highlight: #e0b0ff; /* Púrpura Pastel */
+}
+
+/* Fuentes */
+body {
+    font-family: 'Roboto Mono', monospace;
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-light);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Elementos Comunes */
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--color-highlight);
+    text-shadow: 0 0 10px var(--color-highlight), 0 0 20px var(--color-highlight);
+    transition: text-shadow 0.3s ease-in-out;
+}
+
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+p {
+    line-height: 1.8;
+}
+
+/* Barra de Navegación (Header y Nav) */
+.cyber-header {
+    background: rgba(13, 13, 43, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 1.5rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--color-accent-purple);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.cyber-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.cyber-logo {
+    font-size: 1.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.cyber-menu {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.cyber-menu a {
+    text-decoration: none;
+    color: var(--color-text-light);
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.3s ease, text-shadow 0.3s ease;
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+
+.cyber-menu a:hover {
+    color: var(--color-accent-pink);
+    transform: scale(1.1);
+    text-shadow: 0 0 5px var(--color-accent-pink), 0 0 10px var(--color-accent-pink);
+}
+
+/* Secciones de Contenido (Main y Sections) */
+.cyber-main {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.cyber-section {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 4rem;
+    margin-bottom: 4rem;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+}
+
+.cyber-section:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
+}
+
+/* Sección de Introducción */
+.intro-section {
+    position: relative;
+    padding: 150px 0;
+}
+
+.intro-content {
+    position: relative;
+    z-index: 2;
+}
+
+.glow-sphere {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, var(--color-accent-pink) 0%, var(--color-accent-purple) 50%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(50px);
+    opacity: 0.5;
+    animation: pulse-glow 5s infinite alternate;
+}
+
+@keyframes pulse-glow {
+    from { transform: translate(-50%, -50%) scale(1); opacity: 0.5; }
+    to { transform: translate(-50%, -50%) scale(1.1); opacity: 0.8; }
+}
+
+/* Bloques de Código */
+.code-container {
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--color-accent-purple);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    box-shadow: 0 0 15px var(--color-accent-purple);
+    transition: box-shadow 0.3s ease;
+}
+
+.code-container:hover {
+    box-shadow: 0 0 25px var(--color-accent-pink);
+}
+
+/* Nuevo contenedor para el scroll */
+.scrollable-code {
+    max-height: 400px; /* Limita la altura del bloque */
+    overflow-y: auto; /* Permite el scroll vertical */
+    padding-right: 15px; /* Espacio para que el texto no toque la barra de scroll */
+}
+
+/* Estilo para la barra de desplazamiento */
+.scrollable-code::-webkit-scrollbar {
+    width: 8px;
+}
+
+.scrollable-code::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.scrollable-code::-webkit-scrollbar-thumb {
+    background-color: var(--color-accent-purple);
+    border-radius: 10px;
+    border: 2px solid var(--color-bg-dark);
+}
+
+pre {
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    padding: 0;
+    overflow-x: auto;
+}
+
+code {
+    font-family: 'Roboto Mono', monospace;
+    color: var(--color-text-light);
+    white-space: pre;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+}
+
+/* Quizzes y Actividades */
+.quiz-container, .activity-container {
+    margin-top: 2rem;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 2rem;
+    text-align: center;
+}
+
+#galaxy-canvas {
+    background-color: transparent;
+    border: 1px solid var(--color-accent-blue);
+    border-radius: 10px;
+    cursor: crosshair;
+}
+
+/* Pie de Página (Footer) */
+.cyber-footer {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(13, 13, 43, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 2px solid var(--color-accent-purple);
+}
+
+.cyber-footer p {
+    margin: 0;
+    color: var(--color-accent-pink);
+    text-shadow: 0 0 5px var(--color-accent-pink);
+}
